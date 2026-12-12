@@ -8,7 +8,7 @@ server = app.server
 
 df = pd.DataFrame({
     "Subject": ["Python", "Data Science", "Machine Learning", "Web Dev", "SQL"],
-    "Marks":,
+    "Marks": [95, 88, 92, 85, 90],
     "Hours_Studied": [40, 35, 30, 20, 25]
 })
 
